@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | JPMorgan Style</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Inter:wght@400;500;700&family=Barlow+Condensed:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">JPM STYLE</a>
+            
+            <nav class="nav-links">
+                <a href="index.html">Strona Główna</a>
+                <a href="o-nas.html">O Nas</a>
+                <a href="oferta.html">Oferta</a>
+                <a href="opinie.html">Opinie</a>
+                <a href="kontakt.html">Kontakt</a>
+            </nav>
+
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="mobile-nav" id="mobile-nav">
+        <a href="index.html" class="mobile-link">Strona Główna</a>
+        <a href="o-nas.html" class="mobile-link">O Nas</a>
+        <a href="oferta.html" class="mobile-link">Oferta</a>
+        <a href="opinie.html" class="mobile-link">Opinie</a>
+        <a href="kontakt.html" class="mobile-link">Kontakt</a>
+    </nav>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="tag reveal">Jesteśmy do Twojej dyspozycji</span>
+                <h1 class="reveal">Kontakt</h1>
+            </div>
+        </section>
+
+        <section class="section-dark">
+            <div class="container reveal">
+                <div class="contact-grid">
+                    <div class="contact-form">
+                        <div class="section-header">
+                            <span class="tag">Formularz</span>
+                            <h2 style="color: #FFFFFF; font-size: 2.5rem;">Zostaw wiadomość</h2>
+                        </div>
+                        <div class="form-group">
+                            <label>Imię i nazwisko</label>
+                            <input type="text" placeholder="Jan Kowalski">
+                        </div>
+                        <div class="form-group">
+                            <label>Adres e-mail</label>
+                            <input type="email" placeholder="jan@kowalski.pl">
+                        </div>
+                        <div class="form-group">
+                            <label>Temat rozmowy</label>
+                            <input type="text" placeholder="Np. Zarządzanie majątkiem">
+                        </div>
+                        <div class="form-group">
+                            <label>Twoja wiadomość</label>
+                            <textarea rows="4" placeholder="Jak możemy Ci pomóc?"></textarea>
+                        </div>
+                        <button class="pill-btn pill-btn-filled" style="width: fit-content; margin-top: 2rem;">Wyślij zapytanie</button>
+                    </div>
+                    <div class="contact-info-list" style="background: var(--bg-card); padding: 4rem; border: 1px solid var(--border-light);">
+                        <div class="contact-info-item">
+                            <div class="info-content">
+                                <span class="tag" style="margin-bottom: 0.5rem;">Lokalizacja</span>
+                                <h4 style="font-size: 1.5rem;">Warszawa</h4>
+                                <p>ul. Warszawska 100<br>00-001 Warszawa, Polska</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="info-content">
+                                <span class="tag" style="margin-bottom: 0.5rem;">E-mail</span>
+                                <h4 style="font-size: 1.5rem;">Bezpośredni kontakt</h4>
+                                <p>biuro@jpm-style.pl<br>inwestycje@jpm-style.pl</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="info-content">
+                                <span class="tag" style="margin-bottom: 0.5rem;">Telefon</span>
+                                <h4 style="font-size: 1.5rem;">Infolinia</h4>
+                                <p>+48 22 000 00 00<br>Pn - Pt: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-light" style="padding: 0;">
+            <div style="height: 400px; width: 100%; filter: grayscale(1) invert(0.1);">
+                <iframe 
+                    src="https://maps.google.com/maps?q=Warszawa&output=embed" 
+                    width="100%" 
+                    height="100%" 
+                    frameborder="0" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <div class="logo" style="font-size: 1.5rem;">JPM STYLE</div>
+            <div class="footer-links">
+                <a href="o-nas.html">O nas</a>
+                <a href="oferta.html">Oferta</a>
+                <a href="opinie.html">Prywatność</a>
+                <a href="kontakt.html">Regulamin</a>
+            </div>
+            <div class="copyright">
+                &copy; 2025 JPM Style. Wszelkie prawa zastrzeżone.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

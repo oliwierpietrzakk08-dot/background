@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Gallery | One-Time Aurora</title>
+    <meta name="description" content="Cinematic Art Gallery Template - One-Time Aurora Intro Experience.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- One-Time Cinema Hero -->
+    <section class="hero-section">
+        <!-- Layer 1: Background Video (Plays once, fades to #000 at end) -->
+        <div class="hero-video-wrap">
+            <video class="intro-video" autoplay muted playsinline poster="photos/poster.jpg" preload="auto">
+                <source src="videos/intro.mp4" type="video/mp4">
+                <!-- Fallback text -->
+                [ CINEMATIC INTRO ]
+            </video>
+        </div>
+
+        <!-- Layer 2: Content (Always on top, stays visible) -->
+        <div class="container hero-content">
+            <h1>[ NAGŁÓWEK HERO ]</h1>
+            <p style="max-width: 600px; margin: 0 auto 3rem; font-size: 1.25rem;">[ OPIS HERO - KINOWE WEJŚCIE I MINIMALIZM ]</p>
+            <div style="display: flex; gap: 1.5rem; justify-content: center;">
+                <a href="#services" class="pill-btn">[ CTA GŁÓWNE ]</a>
+                <a href="#about" class="pill-btn" style="border-color: rgba(255,255,255,0.2); color: rgba(255,255,255,0.5);">[ POZNAJ NAS ]</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation -->
+    <header>
+        <div class="header-container">
+            <a href="#" class="logo">DARK / GALLERY</a>
+            <nav style="display: flex; gap: 2rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: #FFFFFF;">
+                <a href="#services">Usługi</a>
+                <a href="#about">O nas</a>
+                <a href="#contact">Dialog</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Services Section -->
+        <section id="services" class="section section-alt">
+            <div class="container">
+                <div class="reveal" style="text-align: center; margin-bottom: 6rem;">
+                    <h2 style="font-size: 3.5rem;">[ NAGŁÓWEK USŁUGI ]</h2>
+                </div>
+                <div class="card-grid">
+                    <div class="card reveal" style="transition-delay: 0.1s;">
+                        <div class="card-img-wrap">
+                            <div style="height: 100%; display: flex; align-items: center; justify-content: center; color: #333; font-size: 0.8rem; text-transform: uppercase;">[ ZDJĘCIE 1 ]</div>
+                        </div>
+                        <h3>[ USŁUGA 1 ]</h3>
+                        <p style="margin: 1.5rem 0 2.5rem;">[ OPIS USŁUGI 1 ]</p>
+                        <a href="#contact" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #FFFFFF;">[ WIĘCEJ ] &rarr;</a>
+                    </div>
+                    <div class="card reveal" style="transition-delay: 0.2s;">
+                        <div class="card-img-wrap">
+                            <div style="height: 100%; display: flex; align-items: center; justify-content: center; color: #333; font-size: 0.8rem; text-transform: uppercase;">[ ZDJĘCIE 2 ]</div>
+                        </div>
+                        <h3>[ USŁUGA 2 ]</h3>
+                        <p style="margin: 1.5rem 0 2.5rem;">[ OPIS USŁUGI 2 ]</p>
+                        <a href="#contact" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #FFFFFF;">[ WIĘCEJ ] &rarr;</a>
+                    </div>
+                    <div class="card reveal" style="transition-delay: 0.3s;">
+                        <div class="card-img-wrap">
+                            <div style="height: 100%; display: flex; align-items: center; justify-content: center; color: #333; font-size: 0.8rem; text-transform: uppercase;">[ ZDJĘCIE 3 ]</div>
+                        </div>
+                        <h3>[ USŁUGA 3 ]</h3>
+                        <p style="margin: 1.5rem 0 2.5rem;">[ OPIS USŁUGI 3 ]</p>
+                        <a href="#contact" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #FFFFFF;">[ WIĘCEJ ] &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center;">
+                    <div class="reveal">
+                        <div style="aspect-ratio: 4/5; background: #050505; border: 1px solid #1F2937;" class="card-img-wrap">
+                            <div style="height: 100%; display: flex; align-items: center; justify-content: center; color: #333; text-transform: uppercase; letter-spacing: 0.1em;">
+                                [ ZDJĘCIE O NAS ]
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reveal max-w-700" style="transition-delay: 0.2s; text-align: left;">
+                        <h2 style="font-size: 3.5rem; margin-bottom: 2rem;">[ O FIRMIE ]</h2>
+                        <p style="margin-bottom: 2.5rem; font-size: 1.1rem; line-height: 1.8;">[ DŁUŻSZY OPIS FILOZOFII FIRMY - PLACEHOLDER ]</p>
+                        <a href="#contact" class="pill-btn">[ DOWIEDZ SIĘ WIĘCEJ ]</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section section-alt">
+            <div class="container reveal" style="text-align: center;">
+                <h2 style="font-size: 4rem; margin-bottom: 4rem;">[ KONTAKT ]</h2>
+                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 4rem; text-align: left; max-width: 800px; margin: 0 auto;">
+                    <div>
+                        <h4 style="margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.9rem;">Lokalizacja</h4>
+                        <p>[ MIASTO, ULICA ]</p>
+                    </div>
+                    <div>
+                        <h4 style="margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.9rem;">E-mail</h4>
+                        <p>[ EMAIL@FIRMA.PL ]</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-12 bg-black border-t border-gray-900">
+        <div class="container">
+            <div class="footer-grid reveal" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 4rem; text-align: left;">
+                <div class="footer-col">
+                    <h4 style="color: #FFFFFF; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;">DARK / GALLERY</h4>
+                    <p style="font-size: 0.8rem; color: #4B5563;">[ KRÓTKI TAGLINE ]</p>
+                </div>
+                <div class="footer-col">
+                    <h4 style="color: #FFFFFF; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;">Nawigacja</h4>
+                    <ul style="list-style: none; font-size: 0.8rem; color: #4B5563;">
+                        <li><a href="#hero">[ START ]</a></li>
+                        <li><a href="#services">[ USŁUGI ]</a></li>
+                        <li><a href="#about">[ O NAS ]</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col" style="text-align: right;">
+                    <p style="font-size: 0.8rem; color: rgba(255,255,255,0.2);">&copy; 2025 DARK GALLERY. <br> [ WSZYSTKIE PRAWA ZASTRZEŻONE ]</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
