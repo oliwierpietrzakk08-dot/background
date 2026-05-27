@@ -3,144 +3,489 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dark Gallery | One-Time Aurora</title>
-    <meta name="description" content="Cinematic Art Gallery Template - One-Time Aurora Intro Experience.">
-    
-    <!-- Google Fonts -->
+    <title>Leszek Skórski | Specjalista IT & Nauczyciel Informatyki</title>
+    <meta name="description" content="Leszek Skórski – doświadczony specjalista IT i nauczyciel informatyki. Programowanie, sieci, cyberbezpieczeństwo i edukacja technologiczna.">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&display=swap" rel="stylesheet">
-    
-    <!-- CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- One-Time Cinema Hero -->
-    <section class="hero-section">
-        <!-- Layer 1: Background Video (Plays once, fades to #000 at end) -->
-        <div class="hero-video-wrap">
-            <video class="intro-video" autoplay muted playsinline poster="photos/poster.jpg" preload="auto">
-                <source src="videos/intro.mp4" type="video/mp4">
-                <!-- Fallback text -->
-                [ CINEMATIC INTRO ]
-            </video>
+    <!-- Navigation -->
+    <header id="header">
+        <div class="header-container">
+            <a href="#hero" class="logo">
+                <span class="logo-bracket">&lt;</span>LS<span class="logo-bracket">/&gt;</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#o-mnie">O mnie</a>
+                <a href="#kompetencje">Kompetencje</a>
+                <a href="#nauczanie">Nauczanie</a>
+                <a href="#kontakt">Kontakt</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
         </div>
+        <nav class="mobile-nav" id="mobileNav">
+            <a href="#o-mnie">O mnie</a>
+            <a href="#kompetencje">Kompetencje</a>
+            <a href="#nauczanie">Nauczanie</a>
+            <a href="#kontakt">Kontakt</a>
+        </nav>
+    </header>
 
-        <!-- Layer 2: Content (Always on top, stays visible) -->
-        <div class="container hero-content">
-            <h1>[ NAGŁÓWEK HERO ]</h1>
-            <p style="max-width: 600px; margin: 0 auto 3rem; font-size: 1.25rem;">[ OPIS HERO - KINOWE WEJŚCIE I MINIMALIZM ]</p>
-            <div style="display: flex; gap: 1.5rem; justify-content: center;">
-                <a href="#services" class="pill-btn">[ CTA GŁÓWNE ]</a>
-                <a href="#about" class="pill-btn" style="border-color: rgba(255,255,255,0.2); color: rgba(255,255,255,0.5);">[ POZNAJ NAS ]</a>
+    <!-- Hero -->
+    <section id="hero" class="hero-section">
+        <canvas id="heroCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-fade">
+                <span class="badge-dot"></span>
+                Specjalista IT &amp; Nauczyciel
             </div>
+            <h1 class="hero-name reveal-up">
+                Leszek<br><span class="name-accent">Skórski</span>
+            </h1>
+            <p class="hero-subtitle reveal-up delay-1">
+                Programista · Nauczyciel Informatyki · Pasjonat Technologii
+            </p>
+            <div class="hero-cta reveal-up delay-2">
+                <a href="#o-mnie" class="btn btn-primary">Poznaj mnie</a>
+                <a href="#kontakt" class="btn btn-ghost">Kontakt</a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Przewiń</span>
+            <div class="scroll-line"></div>
         </div>
     </section>
 
-    <!-- Navigation -->
-    <header>
-        <div class="header-container">
-            <a href="#" class="logo">DARK / GALLERY</a>
-            <nav style="display: flex; gap: 2rem; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: #FFFFFF;">
-                <a href="#services">Usługi</a>
-                <a href="#about">O nas</a>
-                <a href="#contact">Dialog</a>
-            </nav>
-        </div>
-    </header>
-
     <main>
-        <!-- Services Section -->
-        <section id="services" class="section section-alt">
+        <!-- About -->
+        <section id="o-mnie" class="section">
             <div class="container">
-                <div class="reveal" style="text-align: center; margin-bottom: 6rem;">
-                    <h2 style="font-size: 3.5rem;">[ NAGŁÓWEK USŁUGI ]</h2>
-                </div>
-                <div class="card-grid">
-                    <div class="card reveal" style="transition-delay: 0.1s;">
-                        <div class="card-img-wrap">
-                            <div style="height: 100%; display: flex; align-items: center; justify-content: center; color: #333; font-size: 0.8rem; text-transform: uppercase;">[ ZDJĘCIE 1 ]</div>
+                <div class="about-grid">
+                    <div class="about-photo-col reveal-left">
+                        <div class="photo-frame">
+                            <div class="photo-placeholder">
+                                <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="60" cy="45" r="22" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M18 105c0-23.196 18.804-42 42-42s42 18.804 42 42" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                                <span>Zdjęcie profilowe</span>
+                            </div>
+                            <div class="photo-deco-line"></div>
                         </div>
-                        <h3>[ USŁUGA 1 ]</h3>
-                        <p style="margin: 1.5rem 0 2.5rem;">[ OPIS USŁUGI 1 ]</p>
-                        <a href="#contact" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #FFFFFF;">[ WIĘCEJ ] &rarr;</a>
-                    </div>
-                    <div class="card reveal" style="transition-delay: 0.2s;">
-                        <div class="card-img-wrap">
-                            <div style="height: 100%; display: flex; align-items: center; justify-content: center; color: #333; font-size: 0.8rem; text-transform: uppercase;">[ ZDJĘCIE 2 ]</div>
-                        </div>
-                        <h3>[ USŁUGA 2 ]</h3>
-                        <p style="margin: 1.5rem 0 2.5rem;">[ OPIS USŁUGI 2 ]</p>
-                        <a href="#contact" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #FFFFFF;">[ WIĘCEJ ] &rarr;</a>
-                    </div>
-                    <div class="card reveal" style="transition-delay: 0.3s;">
-                        <div class="card-img-wrap">
-                            <div style="height: 100%; display: flex; align-items: center; justify-content: center; color: #333; font-size: 0.8rem; text-transform: uppercase;">[ ZDJĘCIE 3 ]</div>
-                        </div>
-                        <h3>[ USŁUGA 3 ]</h3>
-                        <p style="margin: 1.5rem 0 2.5rem;">[ OPIS USŁUGI 3 ]</p>
-                        <a href="#contact" style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: #FFFFFF;">[ WIĘCEJ ] &rarr;</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Section -->
-        <section id="about" class="section">
-            <div class="container">
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center;">
-                    <div class="reveal">
-                        <div style="aspect-ratio: 4/5; background: #050505; border: 1px solid #1F2937;" class="card-img-wrap">
-                            <div style="height: 100%; display: flex; align-items: center; justify-content: center; color: #333; text-transform: uppercase; letter-spacing: 0.1em;">
-                                [ ZDJĘCIE O NAS ]
+                        <div class="stats-row">
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="15">0</span>
+                                <span class="stat-label">Lat doświadczenia</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="500">0</span>
+                                <span class="stat-label">Absolwentów</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-target="30">0</span>
+                                <span class="stat-label">Ukończonych projektów</span>
                             </div>
                         </div>
                     </div>
-                    <div class="reveal max-w-700" style="transition-delay: 0.2s; text-align: left;">
-                        <h2 style="font-size: 3.5rem; margin-bottom: 2rem;">[ O FIRMIE ]</h2>
-                        <p style="margin-bottom: 2.5rem; font-size: 1.1rem; line-height: 1.8;">[ DŁUŻSZY OPIS FILOZOFII FIRMY - PLACEHOLDER ]</p>
-                        <a href="#contact" class="pill-btn">[ DOWIEDZ SIĘ WIĘCEJ ]</a>
+                    <div class="about-text-col reveal-right">
+                        <div class="section-tag">O mnie</div>
+                        <h2 class="section-title">Technologia to moja pasja,<br>edukacja – <span class="accent">misja</span></h2>
+                        <p class="about-lead">
+                            Od ponad 15 lat łączę praktyczną wiedzę z dziedziny informatyki z pasją do nauczania. Jestem przekonany, że najlepsi specjaliści IT to ci, którzy potrafią nie tylko pisać kod, ale i tłumaczyć złożone zagadnienia w prosty, zrozumiały sposób.
+                        </p>
+                        <p class="about-body">
+                            Jako nauczyciel w szkole o profilu informatycznym każdego dnia pomagam młodym ludziom odkrywać świat programowania, sieci komputerowych i nowoczesnych technologii. Wierzę, że dobrze przekazana wiedza to fundament, na którym uczniowie budują swoje przyszłe kariery.
+                        </p>
+                        <div class="about-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Sieci LAN/WAN</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">Cyberbezpieczeństwo</span>
+                            <span class="tag">Bazy danych</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">SQL</span>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="section section-alt">
-            <div class="container reveal" style="text-align: center;">
-                <h2 style="font-size: 4rem; margin-bottom: 4rem;">[ KONTAKT ]</h2>
-                <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 4rem; text-align: left; max-width: 800px; margin: 0 auto;">
-                    <div>
-                        <h4 style="margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.9rem;">Lokalizacja</h4>
-                        <p>[ MIASTO, ULICA ]</p>
+        <!-- Skills -->
+        <section id="kompetencje" class="section section-dark">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <div class="section-tag">Kompetencje</div>
+                    <h2 class="section-title">Obszary <span class="accent">specjalizacji</span></h2>
+                    <p class="section-desc">Szerokie kompetencje techniczne poparte wieloletnim doświadczeniem zawodowym i dydaktycznym.</p>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card reveal-up" style="--delay: 0.05s">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="4" y="10" width="40" height="28" rx="2" stroke="currentColor" stroke-width="2"/>
+                                <path d="M16 20l-4 4 4 4M32 20l4 4-4 4M27 17l-6 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Programowanie</h3>
+                        <p>Python, JavaScript, PHP, Java, C++. Pisanie czystego, wydajnego i dobrze udokumentowanego kodu.</p>
+                        <div class="skill-bar"><div class="skill-fill" data-width="92"></div></div>
+                        <span class="skill-percent">92%</span>
                     </div>
-                    <div>
-                        <h4 style="margin-bottom: 1.5rem; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.9rem;">E-mail</h4>
-                        <p>[ EMAIL@FIRMA.PL ]</p>
+
+                    <div class="skill-card reveal-up" style="--delay: 0.1s">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="10" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="24" cy="24" r="20" stroke="currentColor" stroke-width="2"/>
+                                <path d="M4 24h40M24 4c-5 6-7 12-7 20s2 14 7 20M24 4c5 6 7 12 7 20s-2 14-7 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Sieci komputerowe</h3>
+                        <p>Projektowanie, konfiguracja i administracja sieciami LAN/WAN. Cisco, protokoły TCP/IP, routing.</p>
+                        <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+                        <span class="skill-percent">88%</span>
                     </div>
+
+                    <div class="skill-card reveal-up" style="--delay: 0.15s">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M24 4L6 12v12c0 10.5 7.7 20.3 18 23 10.3-2.7 18-12.5 18-23V12L24 4z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                <path d="M17 24l5 5 9-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Cyberbezpieczeństwo</h3>
+                        <p>Audyty bezpieczeństwa, testy penetracyjne, ochrona danych i systemów przed zagrożeniami cyfrowymi.</p>
+                        <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+                        <span class="skill-percent">85%</span>
+                    </div>
+
+                    <div class="skill-card reveal-up" style="--delay: 0.2s">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="6" y="8" width="36" height="26" rx="2" stroke="currentColor" stroke-width="2"/>
+                                <path d="M16 34v6M32 34v6M10 40h28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                <rect x="12" y="14" width="10" height="14" rx="1" stroke="currentColor" stroke-width="2"/>
+                                <path d="M27 14h8M27 20h8M27 26h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Administracja systemami</h3>
+                        <p>Linux (Debian, Ubuntu, CentOS), Windows Server, wirtualizacja, konteneryzacja Docker i Kubernetes.</p>
+                        <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+                        <span class="skill-percent">90%</span>
+                    </div>
+
+                    <div class="skill-card reveal-up" style="--delay: 0.25s">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <ellipse cx="24" cy="14" rx="16" ry="6" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 14v10c0 3.314 7.163 6 16 6s16-2.686 16-6V14" stroke="currentColor" stroke-width="2"/>
+                                <path d="M8 24v10c0 3.314 7.163 6 16 6s16-2.686 16-6V24" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <h3>Bazy danych</h3>
+                        <p>Projektowanie i optymalizacja baz MySQL, PostgreSQL, MongoDB. Modelowanie danych i SQL na poziomie zaawansowanym.</p>
+                        <div class="skill-bar"><div class="skill-fill" data-width="87"></div></div>
+                        <span class="skill-percent">87%</span>
+                    </div>
+
+                    <div class="skill-card reveal-up" style="--delay: 0.3s">
+                        <div class="skill-icon">
+                            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M8 40V20l16-12 16 12v20" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                <rect x="18" y="26" width="12" height="14" rx="1" stroke="currentColor" stroke-width="2"/>
+                                <path d="M24 26v14" stroke="currentColor" stroke-width="2"/>
+                                <path d="M14 24h4M30 24h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <h3>Dydaktyka IT</h3>
+                        <p>Opracowywanie programów nauczania, metodyki STEM, projektowe podejście do edukacji technicznej.</p>
+                        <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+                        <span class="skill-percent">95%</span>
+                    </div>
+                </div>
+
+                <!-- Certifications -->
+                <div class="certs-row reveal-up">
+                    <div class="cert-item">
+                        <span class="cert-icon">&#9670;</span>
+                        <span>Cisco CCNA</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-icon">&#9670;</span>
+                        <span>CompTIA Security+</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-icon">&#9670;</span>
+                        <span>Microsoft MTA</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-icon">&#9670;</span>
+                        <span>Linux Professional Institute</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-icon">&#9670;</span>
+                        <span>Oracle Database SQL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teaching -->
+        <section id="nauczanie" class="section">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <div class="section-tag">Nauczanie</div>
+                    <h2 class="section-title">Przedmioty i <span class="accent">kursy</span></h2>
+                    <p class="section-desc">Przekazuję wiedzę w sposób praktyczny, skupiając się na rzeczywistych umiejętnościach potrzebnych na rynku pracy.</p>
+                </div>
+
+                <div class="courses-grid">
+                    <div class="course-card reveal-up" style="--delay: 0.05s">
+                        <div class="course-num">01</div>
+                        <h3>Programowanie aplikacji</h3>
+                        <p>Nauka programowania od podstaw w Pythonie i JavaScript. Algorytmy, struktury danych, paradygmaty programowania obiektowego i funkcyjnego.</p>
+                        <ul class="course-topics">
+                            <li>Algorytmika i struktury danych</li>
+                            <li>Python / JavaScript</li>
+                            <li>Wzorce projektowe</li>
+                            <li>Git &amp; dobre praktyki</li>
+                        </ul>
+                        <span class="course-level">Poziom: Podstawowy–Zaawansowany</span>
+                    </div>
+
+                    <div class="course-card reveal-up" style="--delay: 0.1s">
+                        <div class="course-num">02</div>
+                        <h3>Sieci komputerowe</h3>
+                        <p>Kompleksowe zajęcia z budowy i administracji sieciami komputerowymi, protokołami komunikacyjnymi i sprzętem sieciowym.</p>
+                        <ul class="course-topics">
+                            <li>Model OSI / TCP/IP</li>
+                            <li>Konfiguracja routerów i przełączników</li>
+                            <li>Bezpieczeństwo sieci</li>
+                            <li>Przygotowanie do CCNA</li>
+                        </ul>
+                        <span class="course-level">Poziom: Średniozaawansowany</span>
+                    </div>
+
+                    <div class="course-card reveal-up" style="--delay: 0.15s">
+                        <div class="course-num">03</div>
+                        <h3>Systemy operacyjne</h3>
+                        <p>Administracja systemami Linux i Windows. Wirtualizacja, zarządzanie serwerami, skryptowanie powłoki i automatyzacja.</p>
+                        <ul class="course-topics">
+                            <li>Linux – administracja i CLI</li>
+                            <li>Windows Server</li>
+                            <li>Bash &amp; PowerShell</li>
+                            <li>Wirtualizacja (VirtualBox, VMware)</li>
+                        </ul>
+                        <span class="course-level">Poziom: Podstawowy–Zaawansowany</span>
+                    </div>
+
+                    <div class="course-card reveal-up" style="--delay: 0.2s">
+                        <div class="course-num">04</div>
+                        <h3>Bezpieczeństwo IT</h3>
+                        <p>Zagadnienia cyberbezpieczeństwa, ochrony danych osobowych i systemów informatycznych. Etyczny hacking i audyty bezpieczeństwa.</p>
+                        <ul class="course-topics">
+                            <li>RODO i prawo IT</li>
+                            <li>Testy penetracyjne</li>
+                            <li>Kryptografia podstawy</li>
+                            <li>Social engineering – obrona</li>
+                        </ul>
+                        <span class="course-level">Poziom: Zaawansowany</span>
+                    </div>
+
+                    <div class="course-card reveal-up" style="--delay: 0.25s">
+                        <div class="course-num">05</div>
+                        <h3>Bazy danych</h3>
+                        <p>Projektowanie relacyjnych i nierelacyjnych baz danych. SQL od podstaw do zaawansowanych zapytań i optymalizacji wydajności.</p>
+                        <ul class="course-topics">
+                            <li>Modelowanie danych (ERD)</li>
+                            <li>SQL – zapytania i procedury</li>
+                            <li>MySQL / PostgreSQL</li>
+                            <li>Podstawy NoSQL (MongoDB)</li>
+                        </ul>
+                        <span class="course-level">Poziom: Podstawowy–Średniozaawansowany</span>
+                    </div>
+
+                    <div class="course-card course-card-cta reveal-up" style="--delay: 0.3s">
+                        <div class="course-num">+</div>
+                        <h3>Indywidualne konsultacje</h3>
+                        <p>Oferuję również indywidualne zajęcia i konsultacje dla uczniów oraz osób chcących rozwinąć swoje umiejętności techniczne.</p>
+                        <a href="#kontakt" class="btn btn-primary" style="margin-top: 2rem; display: inline-block;">Umów konsultację</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline -->
+        <section class="section section-dark">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <div class="section-tag">Doświadczenie</div>
+                    <h2 class="section-title">Ścieżka <span class="accent">kariery</span></h2>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-item reveal-left">
+                        <div class="timeline-year">2010<br><span>–</span><br>dziś</div>
+                        <div class="timeline-content">
+                            <h3>Nauczyciel Informatyki</h3>
+                            <p class="timeline-company">Szkoła o profilu informatycznym</p>
+                            <p>Prowadzenie zajęć z programowania, sieci komputerowych i systemów operacyjnych. Przygotowywanie uczniów do egzaminów zawodowych i olimpiad informatycznych.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal-right">
+                        <div class="timeline-year">2008<br><span>–</span><br>2010</div>
+                        <div class="timeline-content">
+                            <h3>Administrator Systemów IT</h3>
+                            <p class="timeline-company">Firma technologiczna</p>
+                            <p>Zarządzanie infrastrukturą sieciową i serwerową przedsiębiorstwa. Wdrożenia systemów, helpdesk i szkolenia pracowników.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal-left">
+                        <div class="timeline-year">2005<br><span>–</span><br>2008</div>
+                        <div class="timeline-content">
+                            <h3>Programista &amp; Analityk IT</h3>
+                            <p class="timeline-company">Software House</p>
+                            <p>Tworzenie aplikacji webowych i desktopowych. Analiza wymagań, projektowanie architektury i testowanie oprogramowania.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal-right">
+                        <div class="timeline-year">2001<br><span>–</span><br>2005</div>
+                        <div class="timeline-content">
+                            <h3>Studia Informatyczne</h3>
+                            <p class="timeline-company">Wyższa Uczelnia Techniczna</p>
+                            <p>Kierunek: Informatyka. Specjalizacja: systemy sieciowe i bezpieczeństwo informacji. Dyplom inżyniera z wyróżnieniem.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="kontakt" class="section">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <div class="section-tag">Kontakt</div>
+                    <h2 class="section-title">Skontaktuj się <span class="accent">ze mną</span></h2>
+                    <p class="section-desc">Chętnie odpowiem na pytania dotyczące zajęć, konsultacji lub współpracy.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal-left">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Lokalizacja</h4>
+                                <p>Polska</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>E-mail</h4>
+                                <p>leszek.skorski@szkola.edu.pl</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h4>Godziny kontaktu</h4>
+                                <p>Pon–Pt: 8:00 – 16:00</p>
+                            </div>
+                        </div>
+                        <div class="contact-social">
+                            <h4>Media społecznościowe</h4>
+                            <div class="social-links">
+                                <a href="#" class="social-link" aria-label="LinkedIn">
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/>
+                                    </svg>
+                                    LinkedIn
+                                </a>
+                                <a href="#" class="social-link" aria-label="GitHub">
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form reveal-right" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Imię i nazwisko</label>
+                            <input type="text" id="name" name="name" placeholder="Jan Kowalski" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Adres e-mail</label>
+                            <input type="email" id="email" name="email" placeholder="jan@przyklad.pl" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Temat</label>
+                            <select id="subject" name="subject">
+                                <option value="">Wybierz temat...</option>
+                                <option>Konsultacje indywidualne</option>
+                                <option>Pytanie dotyczące zajęć</option>
+                                <option>Współpraca</option>
+                                <option>Inne</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Wiadomość</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Treść wiadomości..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Wyślij wiadomość
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 2L11 13M22 2L15 22l-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                        <div class="form-success" id="formSuccess">
+                            Wiadomość wysłana! Skontaktuję się wkrótce.
+                        </div>
+                    </form>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer class="py-12 bg-black border-t border-gray-900">
+    <footer>
         <div class="container">
-            <div class="footer-grid reveal" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 4rem; text-align: left;">
-                <div class="footer-col">
-                    <h4 style="color: #FFFFFF; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;">DARK / GALLERY</h4>
-                    <p style="font-size: 0.8rem; color: #4B5563;">[ KRÓTKI TAGLINE ]</p>
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <span class="logo"><span class="logo-bracket">&lt;</span>LS<span class="logo-bracket">/&gt;</span></span>
+                    <p>Leszek Skórski &ndash; Specjalista IT &amp; Nauczyciel Informatyki</p>
                 </div>
-                <div class="footer-col">
-                    <h4 style="color: #FFFFFF; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1rem;">Nawigacja</h4>
-                    <ul style="list-style: none; font-size: 0.8rem; color: #4B5563;">
-                        <li><a href="#hero">[ START ]</a></li>
-                        <li><a href="#services">[ USŁUGI ]</a></li>
-                        <li><a href="#about">[ O NAS ]</a></li>
-                    </ul>
+                <div class="footer-nav">
+                    <a href="#o-mnie">O mnie</a>
+                    <a href="#kompetencje">Kompetencje</a>
+                    <a href="#nauczanie">Nauczanie</a>
+                    <a href="#kontakt">Kontakt</a>
                 </div>
-                <div class="footer-col" style="text-align: right;">
-                    <p style="font-size: 0.8rem; color: rgba(255,255,255,0.2);">&copy; 2025 DARK GALLERY. <br> [ WSZYSTKIE PRAWA ZASTRZEŻONE ]</p>
+                <div class="footer-copy">
+                    <p>&copy; 2025 Leszek Skórski. Wszelkie prawa zastrzeżone.</p>
                 </div>
             </div>
         </div>
